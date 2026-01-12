@@ -1,0 +1,28 @@
+C:\Users\arthu\OneDrive\Documentos\gestor de ativos c#\bin\Debug\net10.0\gestor de ativos c#.exe
+C:\Users\arthu\OneDrive\Documentos\gestor de ativos c#\bin\Debug\net10.0\gestor de ativos c#.deps.json
+C:\Users\arthu\OneDrive\Documentos\gestor de ativos c#\bin\Debug\net10.0\gestor de ativos c#.runtimeconfig.json
+C:\Users\arthu\OneDrive\Documentos\gestor de ativos c#\bin\Debug\net10.0\gestor de ativos c#.dll
+C:\Users\arthu\OneDrive\Documentos\gestor de ativos c#\bin\Debug\net10.0\gestor de ativos c#.pdb
+C:\Users\arthu\OneDrive\Documentos\gestor de ativos c#\obj\Debug\net10.0\gestor de ativos c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthu\OneDrive\Documentos\gestor de ativos c#\obj\Debug\net10.0\gestor de ativos c#.AssemblyInfoInputs.cache
+C:\Users\arthu\OneDrive\Documentos\gestor de ativos c#\obj\Debug\net10.0\gestor de ativos c#.AssemblyInfo.cs
+C:\Users\arthu\OneDrive\Documentos\gestor de ativos c#\obj\Debug\net10.0\gestor de ativos c#.csproj.CoreCompileInputs.cache
+C:\Users\arthu\OneDrive\Documentos\gestor de ativos c#\obj\Debug\net10.0\gestor de ativos c#.dll
+C:\Users\arthu\OneDrive\Documentos\gestor de ativos c#\obj\Debug\net10.0\refint\gestor de ativos c#.dll
+C:\Users\arthu\OneDrive\Documentos\gestor de ativos c#\obj\Debug\net10.0\gestor de ativos c#.pdb
+C:\Users\arthu\OneDrive\Documentos\gestor de ativos c#\obj\Debug\net10.0\gestor de ativos c#.genruntimeconfig.cache
+C:\Users\arthu\OneDrive\Documentos\gestor de ativos c#\obj\Debug\net10.0\ref\gestor de ativos c#.dll
+C:\Users\arthu\OneDrive\Documentos\GitHub\gestor-de-ativos-csharp\bin\Debug\net10.0\gestor de ativos c#.exe
+C:\Users\arthu\OneDrive\Documentos\GitHub\gestor-de-ativos-csharp\bin\Debug\net10.0\gestor de ativos c#.deps.json
+C:\Users\arthu\OneDrive\Documentos\GitHub\gestor-de-ativos-csharp\bin\Debug\net10.0\gestor de ativos c#.runtimeconfig.json
+C:\Users\arthu\OneDrive\Documentos\GitHub\gestor-de-ativos-csharp\bin\Debug\net10.0\gestor de ativos c#.dll
+C:\Users\arthu\OneDrive\Documentos\GitHub\gestor-de-ativos-csharp\bin\Debug\net10.0\gestor de ativos c#.pdb
+C:\Users\arthu\OneDrive\Documentos\GitHub\gestor-de-ativos-csharp\obj\Debug\net10.0\gestor de ativos c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthu\OneDrive\Documentos\GitHub\gestor-de-ativos-csharp\obj\Debug\net10.0\gestor de ativos c#.AssemblyInfoInputs.cache
+C:\Users\arthu\OneDrive\Documentos\GitHub\gestor-de-ativos-csharp\obj\Debug\net10.0\gestor de ativos c#.AssemblyInfo.cs
+C:\Users\arthu\OneDrive\Documentos\GitHub\gestor-de-ativos-csharp\obj\Debug\net10.0\gestor de ativos c#.csproj.CoreCompileInputs.cache
+C:\Users\arthu\OneDrive\Documentos\GitHub\gestor-de-ativos-csharp\obj\Debug\net10.0\gestor de ativos c#.dll
+C:\Users\arthu\OneDrive\Documentos\GitHub\gestor-de-ativos-csharp\obj\Debug\net10.0\refint\gestor de ativos c#.dll
+C:\Users\arthu\OneDrive\Documentos\GitHub\gestor-de-ativos-csharp\obj\Debug\net10.0\gestor de ativos c#.pdb
+C:\Users\arthu\OneDrive\Documentos\GitHub\gestor-de-ativos-csharp\obj\Debug\net10.0\gestor de ativos c#.genruntimeconfig.cache
+C:\Users\arthu\OneDrive\Documentos\GitHub\gestor-de-ativos-csharp\obj\Debug\net10.0\ref\gestor de ativos c#.dll
